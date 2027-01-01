@@ -1,0 +1,25 @@
+# tmznr-ssg
+
+A static site generator written in **Temzunari** (`/te.mɯ.zɯ.na.ɾi/`).
+
+## Security
+
+- [Security Policy](./SECURITY.md) — Vulnerability reporting via GitHub Private Vulnerability Reporting
+
+## Development & Contributions
+
+This project is developed solely by `drumato` as a personal hobby project. **External contributions (issues, pull requests, patches, and feature requests) are not accepted.** See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
+
+AI coding agents are used as needed in the development of this project.
+
+## Disclaimer
+
+This repository and the Temzunari project as a whole are a personal hobby and toy project. It is **not intended for production or commercial use**, and makes no guarantees regarding quality, correctness, behavior, stability, security, or ongoing maintenance.
+
+All code, documentation, and related materials in this project are provided **"as is," without warranty of any kind, express or implied**, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+**Use at your own risk.** In no event shall the author or copyright holders be liable for any claim, damages, losses, or other liability arising from, out of, or in connection with this project or its use.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).

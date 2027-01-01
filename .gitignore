@@ -1,0 +1,25 @@
+# Build outputs & compiled binaries
+target/
+dist/
+*.o
+*.a
+*.out
+
+# Profiling & debug artifacts
+*.prof
+*.cpuprofile
+*.memprofile
+*.trace
+*.debug
+
+# Local task notes & scratch files
+/TASKS.md
+
+# Secrets & local environment overrides
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor junk
+.DS_Store
